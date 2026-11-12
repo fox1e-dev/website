@@ -10,7 +10,7 @@ import { FEATURES, type FeatureId } from './features.ts';
 
 export const SITE = {
   /** No trailing slash. With a `base` configured, include that path. */
-  url: 'https://dfuchss.github.io/astro-studia',
+  url: 'https://fox1e.dev',
 
   /** The look, rendered as `<html data-style>`. `calm` is one accent on
       neutral tiles; `colorful` gives every section its own accent. The values are
@@ -31,7 +31,7 @@ export const SITE = {
   /** Formats every date and number; toLocaleString()'s default drifts between machines. */
   locale: 'en-US',
 
-  email: 'cicero@example.org',
+  email: 'lumi@work.fox1e.dev',
 
   /** The project hero's GitHub button, and the footer credit's link. */
   repo: 'https://github.com/dfuchss/astro-studia',
@@ -41,7 +41,7 @@ export const SITE = {
 
   /** SET THIS TO false once the content is yours: banner on the entry page, word
       in the footer. */
-  demoNotice: true as boolean,
+  demoNotice: false as boolean,
 } as const;
 
 /** Every style SITE.style can name; `colorful` is the :root palette of
@@ -56,9 +56,9 @@ export const STYLES: readonly (typeof SITE.style)[] = ['colorful', 'calm'];
  * published under.
  */
 export const SELF = {
-  first: 'Marcus Tullius',
-  last: 'Cicero',
-  surnames: ['Cicero'],
+  first: 'Lumi',
+  last: 'Yamori',
+  surnames: ['Yamori'],
 } as const;
 
 /**
