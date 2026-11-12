@@ -10,7 +10,7 @@ import { FEATURES, type FeatureId } from './features.ts';
 
 export const SITE = {
   /** No trailing slash. With a `base` configured, include that path. */
-  url: 'https://web.fox1e.dev',
+  url: 'https://fox1e.dev',
 
   /** The look, rendered as `<html data-style>`. `calm` is one accent on
       neutral tiles; `colorful` gives every section its own accent. The values are
