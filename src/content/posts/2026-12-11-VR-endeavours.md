@@ -44,7 +44,7 @@ ln -s ~/Pictures/VRChat ~/.steam/steam/steamapps/compatdata/438100/pfx/drive_c/u
 
 ## VTOL VR modding
 
-At this point I had been eyeing VTOL VR for years and when I got the chance to try it, I jumped at it and I loved it, but it got a bit boring somewhat quickly...that's when I discovered the wonderful world of VTOL VR mods. The F-22 is a long-time favourite for me, so I was excited when I saw a _really nice_ model among the top mods.
+At this point I had been eyeing VTOL VR for years and when I got the chance to try it, I jumped at it and I loved it, but it got a bit boring somewhat quickly...that's when I discovered the wonderful world of VTOL VR mods. The F-22 is a long-time favourite of mine, so I was excited when I saw a _really nice_ model among the top mods.
 
 Unfortunately, I couldn't get the VTOL VR Mod Loader working with my install, so after a while I gave up. In my search for answers and solutions, I posted a question to the VTOL VR modding Discord server. I got no answer then, but a few months later, a ping from the server appeared in my profile. Someone (@mysticmia) figured out the solution and was kind enough to ping everyone who struggled with it! Thank you!
 
