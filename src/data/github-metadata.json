@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T12:21:57.832Z",
+  "fetched": "2026-12-14T18:11:14.448Z",
   "users": {
     "fox1e-dev": {
       "login": "fox1e-dev",
@@ -26,24 +26,24 @@
     "openssl/openssl": {
       "fullName": "openssl/openssl",
       "description": "General purpose TLS and crypto library",
-      "stars": 31654,
-      "forks": 11693,
+      "stars": 31714,
+      "forks": 11715,
       "language": "C",
       "license": "Apache-2.0",
       "archived": false,
       "htmlUrl": "https://github.com/openssl/openssl",
-      "pushedAt": "2026-12-07T10:26:19Z"
+      "pushedAt": "2026-12-14T17:09:39Z"
     },
     "mlm-games/mages": {
       "fullName": "mlm-games/Mages",
       "description": "Multiplatform Matrix chat client",
-      "stars": 190,
+      "stars": 191,
       "forks": 18,
       "language": "Kotlin",
       "license": "AGPL-3.0",
       "archived": false,
       "htmlUrl": "https://github.com/mlm-games/Mages",
-      "pushedAt": "2026-12-07T11:46:11Z"
+      "pushedAt": "2026-12-14T04:49:55Z"
     }
   }
 }
