@@ -47,6 +47,10 @@ const { label } = await getPage('blog');
         <time datetime={frontmatter.date.toISOString().slice(0, 10)}>
           {formatPostDate(frontmatter.date)}
         </time>
+        <span aria-hidden="true">·</span> Latest edit:
+        <time datetime={frontmatter.edit.toISOString().slice(0, 10)}>
+          {formatPostDate(frontmatter.edit)}
+        </time>
         {frontmatter.tags.length > 0 && (
           <>
             <span aria-hidden="true">·</span>

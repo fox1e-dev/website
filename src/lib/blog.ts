@@ -1,4 +1,4 @@
-import { getCollection, type CollectionEntry } from 'astro:content';
+import { type CollectionEntry, getCollection } from 'astro:content';
 import { SITE } from '../consts.ts';
 
 export type Post = CollectionEntry<'posts'>;
