@@ -2,7 +2,7 @@ import { defineCollection, reference, type SchemaContext } from 'astro:content';
 import { z } from 'zod';
 import { file, glob } from 'astro/loaders';
 import { bibtexLoader } from './loaders/bibtex.ts';
-import { FEATURES, type FeatureId } from './features.ts';
+import { type FeatureId, FEATURES } from './features.ts';
 import { SECTIONS } from './consts.ts';
 import { PAPERS } from './lib/paths.ts';
 
@@ -347,6 +347,7 @@ const posts = defineCollection({
     title: z.string(),
     /** Must agree with the filename; publishedPosts() throws if it does not. */
     date: z.coerce.date(),
+    edit: z.date(),
     description: z.string().optional(),
     tags: z
       .union([z.string(), z.array(z.string())])

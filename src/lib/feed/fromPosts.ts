@@ -1,4 +1,4 @@
-import { publishedPosts, permalink } from '../blog.ts';
+import { permalink, publishedPosts } from '../blog.ts';
 import type { FeedItem } from './types.ts';
 
 /** Feed items from the blog (the default). publishedPosts() drops drafts — a
@@ -9,6 +9,7 @@ export async function feedItems(): Promise<FeedItem[]> {
     title: post.data.title,
     description: post.data.description,
     pubDate: post.data.date,
+    editDate: post.data.edit,
     path: permalink(post.id),
     categories: post.data.tags,
   }));

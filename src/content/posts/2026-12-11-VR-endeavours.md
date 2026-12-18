@@ -1,6 +1,7 @@
 ---
 title: VR Endeavours on Arch (based) Linux
 date: 2026-12-11
+edit: 2026-12-16
 description: My journey, struggles, and tips with VR on Linux.
 tags: [Linux, VR, Gaming]
 # draft: true
