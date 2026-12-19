@@ -11,21 +11,21 @@
 <hr>
 <p>Advent, the wonderful time of relaxation, eating too much sugar, and stressing over the newest task from <a href="https://adventofcode.com/2026">Advent of Code</a>…
 For the first time in quite a few years, I decided to try it again.</p>
-<p>As mentioned in the <a href="https://adventofcode.com/2026/about">About (AoC)</a> section, I think the omission of a leaderboard helped me get over a mental block and anxiety of not being good enough- it had precisely been a source of immense stress whenever I looked at AoC in the past.</p>
+<p>As mentioned in the <a href="https://adventofcode.com/2026/about">About (AoC)</a> section, I think the omission of a leaderboard helped me get over a mental block and anxiety of not being good enough - it had precisely been a source of immense stress whenever I looked at AoC in the past.</p>
 <p>For AoC 2026 I used the <a href="https://www.python.org/">Python programming language</a>, and decided to host my code publicly on
 <a href="https://github.com/fox1e-dev/Advent-of-Code-2026">my GitHub</a>.
-Since the repository being publicly accessible, I will use only snippets from it in this post.</p>
+Since the repository is publicly accessible, I will use only snippets from it in this post.</p>
 <h2 id="testing-testing-and-testing-">Testing, testing, and testing… <a name="testing"></a></h2>
 <p>So, the concept of Test-Driven-Development is this fancy term thrown around everywhere, but I haven’t really found a nice explanation for it…
-Mine probably won’t be by the book, but it’s the impression the so far 3 days of AoC left in me.</p>
-<p>You…just write tests for whatever you are doing. <br>
-Easier said than done, I know, but be not afraid, AoC is the perfect learning grounds for this ^^</p>
-<p>Every task, or rather every part, comes with its examples and their respective solutions/parts of a solution. Voilà, test cases!
+Mine probably won’t be by the book, but it’s the impression the, so far, 3 days of AoC left in me.</p>
+<p>You…kinda just write tests for whatever you are doing. <br>
+Easier said than done, I know, but be not afraid, AoC is the perfect thing/project for learning this ^^</p>
+<p>Every task, or rather every part<sup><a href="#user-content-fn-parts" id="user-content-fnref-parts" data-footnote-ref aria-describedby="footnote-label">1</a></sup>, comes with its examples and their respective solutions/parts of a solution. Voilà, test cases!
 Just like that, the perfect base of a test case: a known input, and the expected output. Now it’s up to us to just put it into code.</p>
 <p>I chose the relatively industry-standard <a href="https://docs.pytest.org/en/stable/">pytest lib</a> for my testing. A sledgehammer to crack a nut? Purrhaps a little bit.
 (Admittedly I prefer the “with a canon after a sparrow” but something about English, dictionaries, and proper colloquialisms…)
-Regardless, I decided to properly grab this opportunity and poke pytest during AoC from all the angles I could think of (within reason).
-So far, I familiarised myself (rather closely) with parametrisation, grouping, and plugins (<a href="https://github.com/RKrahl/pytest-dependency">pytest-dependency</a>).
+Regardless, I decided to properly use this opportunity and poke pytest during AoC from all the angles I could think of (within reason).
+So far, I familiarised myself (rather closely) with parametrisation, grouping, and plugins (<a href="https://github.com/RKrahl/pytest-dependency">pytest-dependency</a>, and pytest-md).
 I have to admit, writing and <em>especially</em> executing (after some setup hurdles) pytest test cases in PyCharm is really nice and the IDE goes a long way.</p>
 <p>Here’s an example of a test case from Day 2 (Part 2):</p>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#D2A8FF">@pytest.mark.dependency</span><span style="color:#E6EDF3">(</span><span style="color:#FFA657">name</span><span style="color:#FF7B72">=</span><span style="color:#A5D6FF">"rearrange"</span><span style="color:#E6EDF3">, </span><span style="color:#FFA657">depends</span><span style="color:#FF7B72">=</span><span style="color:#E6EDF3">[</span><span style="color:#A5D6FF">"increment"</span><span style="color:#E6EDF3">]) </span><span style="color:#8B949E"># pytest-dependency</span></span>
@@ -42,8 +42,8 @@ I have to admit, writing and <em>especially</em> executing (after some setup hur
 <span class="line"><span style="color:#FF7B72">    assert</span><span style="color:#E6EDF3"> expected </span><span style="color:#FF7B72">==</span><span style="color:#E6EDF3"> output</span></span></code></pre>
 <h2 id="day-1-dusty-shed-">Day 1: Dusty Shed <a name="d1"></a></h2>
 <p><a href="https://adventofcode.com/2026/day/1">Day 1 task (AoC)</a></p>
-<p>Okay, Day 1 is fairly straightforward, you get a bunch of IDs in a file, and in Part 1<sup><a href="#user-content-fn-parts" id="user-content-fnref-parts" data-footnote-ref aria-describedby="footnote-label">1</a></sup> you are meant to get the product of multiplying the three most common.
-I solved this using a Python <code>Counter</code> collection<sup><a href="#user-content-fn-counter" id="user-content-fnref-counter" data-footnote-ref aria-describedby="footnote-label">2</a></sup>, as it already does most of the work for us:</p>
+<p>Okay, Day 1 is fairly straightforward, you get a bunch of IDs in a file, and in Part 1<sup><a href="#user-content-fn-parts" id="user-content-fnref-parts-2" data-footnote-ref aria-describedby="footnote-label">1</a></sup> you are meant to get the product of multiplying the three <em>most</em> common. <br>
+I solved this using a Python <code>Counter</code><sup><a href="#user-content-fn-counter" id="user-content-fnref-counter" data-footnote-ref aria-describedby="footnote-label">2</a></sup> collection, as it already does most of the work for us:</p>
 <pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#FF7B72">def</span><span style="color:#D2A8FF"> most_common</span><span style="color:#E6EDF3">(ids: list[</span><span style="color:#79C0FF">int</span><span style="color:#E6EDF3">], n: </span><span style="color:#79C0FF">int</span><span style="color:#E6EDF3">) -&gt; set[</span><span style="color:#79C0FF">int</span><span style="color:#E6EDF3">]:</span></span>
 <span class="line"><span style="color:#A5D6FF">    """Return the n most common IDs in list</span></span>
 <span class="line"></span>
@@ -79,7 +79,7 @@ I solved this using a Python <code>Counter</code> collection<sup><a href="#user-
 <span class="line"><span style="color:#FF7B72">    return</span><span style="color:#E6EDF3"> {i[</span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">] </span><span style="color:#FF7B72">for</span><span style="color:#E6EDF3"> i </span><span style="color:#FF7B72">in</span><span style="color:#E6EDF3"> c.most_common()[: </span><span style="color:#FF7B72">-</span><span style="color:#E6EDF3">n </span><span style="color:#FF7B72">-</span><span style="color:#79C0FF"> 1</span><span style="color:#E6EDF3"> : </span><span style="color:#FF7B72">-</span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">]}</span></span></code></pre>
 <h3 id="read-your-docs">Read your docs</h3>
 <p>Seriously though.</p>
-<p>I, too, laughed at the suggestion of just reading the <a href="https://docs.python.org/3/index.html">Python standard library docs</a>,
+<p>I, too, had laughed at the suggestion of just reading the <a href="https://docs.python.org/3/index.html">Python standard library docs</a>,
 but I wouldn’t have known about the <code>Counter</code> if I hadn’t read it previously. The pages are meant to be understood,
 and there is no shame in having to look up some things or retracing your steps a little…
 tbh that’s how I discover a lot of my bugs, retracing the steps and noticing a mistake (I’m looking at <em>you</em> forgotten +/- signs).</p>
@@ -92,7 +92,7 @@ I think there is already some interesting content here, and I am interested in f
 <section data-footnotes class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
 <ol>
 <li id="user-content-fn-parts">
-<p>Each daily task has two parts, the second one usually introducing more complexity <a href="#user-content-fnref-parts" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+<p>Each daily task has two parts, the second one usually introducing more complexity <a href="#user-content-fnref-parts" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-parts-2" data-footnote-backref="" aria-label="Back to reference 1-2" class="data-footnote-backref">↩<sup>2</sup></a></p>
 </li>
 <li id="user-content-fn-counter">
 <p><a href="https://docs.python.org/3/library/collections.html#collections.Counter">collections.Counter (Python docs)</a> <a href="#user-content-fnref-counter" data-footnote-backref="" aria-label="Back to reference 2" class="data-footnote-backref">↩</a></p>
