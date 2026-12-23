@@ -150,5 +150,3 @@ Yeah, sometimes it's that simple, particularly quitting SteamVR and starting it 
 I hope this post helped at least a few souls with their VR struggles and search for solutions. May your base stations
 never fall, and your tether cable never tangle :D \
 Happy playing ^^
-
----
