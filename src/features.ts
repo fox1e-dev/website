@@ -20,7 +20,7 @@ export const FEATURES = {
   /** Dated posts with tags, per-tag pages, drafts, and an RSS feed. */
   blog: true,
   /** An Atom/RSS feed at /feed.xml, so people can follow the site. */
-  feed: false,
+  feed: true,
   /** A curriculum vitae rendered from YAML, with a dated timeline rail. */
   cv: true,
   /** Your code and archived datasets, from a committed metadata file. */
