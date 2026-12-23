@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-21T09:53:51.881Z",
+  "fetched": "2026-12-23T23:27:08.237Z",
   "users": {
     "fox1e-dev": {
       "login": "fox1e-dev",
@@ -26,13 +26,13 @@
     "openssl/openssl": {
       "fullName": "openssl/openssl",
       "description": "General purpose TLS and crypto library",
-      "stars": 31756,
-      "forks": 11747,
+      "stars": 31777,
+      "forks": 11759,
       "language": "C",
       "license": "Apache-2.0",
       "archived": false,
       "htmlUrl": "https://github.com/openssl/openssl",
-      "pushedAt": "2026-12-21T09:09:34Z"
+      "pushedAt": "2026-12-23T19:01:39Z"
     },
     "mlm-games/mages": {
       "fullName": "mlm-games/Mages",
@@ -43,7 +43,7 @@
       "license": "AGPL-3.0",
       "archived": false,
       "htmlUrl": "https://github.com/mlm-games/Mages",
-      "pushedAt": "2026-12-21T07:59:03Z"
+      "pushedAt": "2026-12-23T22:30:12Z"
     }
   }
 }
