@@ -184,7 +184,7 @@
   /* `> [!NOTE]`, built by src/lib/callouts.ts. The colour says how much it
      matters, so it is the same in both styles, and the title says it in words. */
   .prose .callout {
-    --callout: var(--cyan);
+    --callout: var(--blue-callout);
     margin: 1.5rem 0;
     padding: 0.85rem 1.1rem;
     border: 1px solid color-mix(in srgb, var(--callout) 30%, transparent);
@@ -193,16 +193,16 @@
     background: color-mix(in srgb, var(--callout) 7%, transparent);
   }
   .prose .callout-tip {
-    --callout: var(--green);
+    --callout: var(--green-callout);
   }
   .prose .callout-important {
-    --callout: var(--violet);
+    --callout: var(--violet-callout);
   }
   .prose .callout-warning {
-    --callout: var(--amber);
+    --callout: var(--warn);
   }
   .prose .callout-caution {
-    --callout: var(--rose);
+    --callout: var(--critical);
   }
   .prose .callout-title {
     margin-bottom: 0.25rem;
