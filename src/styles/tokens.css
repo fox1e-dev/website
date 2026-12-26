@@ -120,7 +120,7 @@
   --radius-pill: 999px;
 
   /* The shortest side of a control on a touch screen. */
-  --tap: 2.75rem;
+  --tap: 1.5rem;
 
   /* The hero on the entry page and the CV: its text column and portrait. */
   --hero-col: 64ch;
