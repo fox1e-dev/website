@@ -249,10 +249,12 @@ th {
     color var(--dur) var(--ease),
     background var(--dur) var(--ease);
 }
-a.chip:hover {
-  border-color: var(--sec-line);
-  color: var(--sec-strong);
-  background: var(--sec-dim);
+@media not (pointer: coarse) {
+  a.chip:hover {
+    border-color: var(--sec-line);
+    color: var(--sec-strong);
+    background: var(--sec-dim);
+  }
 }
 
 /* jump row: wrapping `.chip` pills linking to ids further down the same page. */
