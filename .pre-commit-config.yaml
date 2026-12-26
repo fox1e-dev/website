@@ -20,15 +20,25 @@ repos:
       - id: npm
         name: npm ci
         args: ['ci']
+        pass_filenames: false
+        fail_fast: true
       - id: npm
         name: npm run check
         args: ['run', 'check']
+        pass_filenames: false
+        fail_fast: true
       - id: npm
         name: npm run docs:check
         args: ['run', 'docs:check']
+        pass_filenames: false
+        fail_fast: true
       - id: npm
         name: npm run build
         args: ['run', 'build']
+        pass_filenames: false
+        fail_fast: true
       - id: npm
         name: npm run audit
         args: ['run', 'audit']
+        pass_filenames: false
+        fail_fast: true
