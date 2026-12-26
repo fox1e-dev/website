@@ -17,7 +17,7 @@
 - id: selfhost
   order: 3
   label: Selfhosting
-  blurb: Tools, configs, etc. for selfhosting services
+  blurb: Tools, configs, etc. for selfhosted services
 - id: matrix
   order: 3
   label: Matrix
