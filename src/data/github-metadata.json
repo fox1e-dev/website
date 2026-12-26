@@ -1,12 +1,12 @@
 {
-  "fetched": "2026-12-23T23:27:08.237Z",
+  "fetched": "2026-12-26T13:37:43.405Z",
   "users": {
     "fox1e-dev": {
       "login": "fox1e-dev",
       "name": "Lumi Yamori",
       "bio": "Curious dev with a passion for cybersec",
       "followers": 8,
-      "publicRepos": 13,
+      "publicRepos": 14,
       "htmlUrl": "https://github.com/fox1e-dev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/81148675?v=4"
     }
@@ -23,16 +23,38 @@
       "htmlUrl": "https://github.com/fox1e-dev/wishlist-charts",
       "pushedAt": "2026-12-07T06:27:45Z"
     },
+    "fox1e-dev/website": {
+      "fullName": "fox1e-dev/website",
+      "description": "Lumi's personal website",
+      "stars": 0,
+      "forks": 0,
+      "language": "Astro",
+      "license": "MIT",
+      "archived": false,
+      "htmlUrl": "https://github.com/fox1e-dev/website",
+      "pushedAt": "2026-12-25T22:09:49Z"
+    },
+    "fox1e-dev/Advent-of-Code-2026": {
+      "fullName": "fox1e-dev/Advent-of-Code-2026",
+      "description": "Code for AoC 2026",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": null,
+      "archived": false,
+      "htmlUrl": "https://github.com/fox1e-dev/Advent-of-Code-2026",
+      "pushedAt": "2026-12-19T02:51:30Z"
+    },
     "openssl/openssl": {
       "fullName": "openssl/openssl",
       "description": "General purpose TLS and crypto library",
-      "stars": 31777,
-      "forks": 11759,
+      "stars": 31794,
+      "forks": 11773,
       "language": "C",
       "license": "Apache-2.0",
       "archived": false,
       "htmlUrl": "https://github.com/openssl/openssl",
-      "pushedAt": "2026-12-23T19:01:39Z"
+      "pushedAt": "2026-12-25T17:25:16Z"
     },
     "mlm-games/mages": {
       "fullName": "mlm-games/Mages",
@@ -43,7 +65,7 @@
       "license": "AGPL-3.0",
       "archived": false,
       "htmlUrl": "https://github.com/mlm-games/Mages",
-      "pushedAt": "2026-12-23T22:30:12Z"
+      "pushedAt": "2026-12-25T11:53:59Z"
     }
   }
 }
