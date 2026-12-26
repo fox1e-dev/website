@@ -1,4 +1,4 @@
-import { FEATURES, type FeatureId } from './features.ts';
+import { type FeatureId, FEATURES } from './features.ts';
 
 /**
  * The config file: single values that decide how the site behaves — where it
@@ -20,10 +20,11 @@ export const SITE = {
   /** A mark beside the wordmark, or `null`. Dimensions and alt are derived;
       `replacesWordmark` for a logo with the name already in it. The wordmark
       itself is `brand` in src/content/pages/site/site.md. */
-  brandLogo: { src: '/assets/img/logo.svg', replacesWordmark: false } as {
+  brandLogo: null as {
     src: string;
     replacesWordmark?: boolean;
   } | null,
+  /* { src: '/assets/img/logo.svg', replacesWordmark: false } */
 
   /** Used for <html lang>. */
   lang: 'en',
