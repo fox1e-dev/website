@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T13:39:34.398Z",
+  "fetched": "2026-12-28T10:36:54.192Z",
   "users": {
     "fox1e-dev": {
       "login": "fox1e-dev",
@@ -32,7 +32,7 @@
       "license": "MIT",
       "archived": false,
       "htmlUrl": "https://github.com/fox1e-dev/website",
-      "pushedAt": "2026-12-26T13:39:12Z"
+      "pushedAt": "2026-12-27T12:11:58Z"
     },
     "fox1e-dev/Advent-of-Code-2026": {
       "fullName": "fox1e-dev/Advent-of-Code-2026",
@@ -48,13 +48,13 @@
     "openssl/openssl": {
       "fullName": "openssl/openssl",
       "description": "General purpose TLS and crypto library",
-      "stars": 31794,
-      "forks": 11773,
+      "stars": 31806,
+      "forks": 11783,
       "language": "C",
       "license": "Apache-2.0",
       "archived": false,
       "htmlUrl": "https://github.com/openssl/openssl",
-      "pushedAt": "2026-12-25T17:25:16Z"
+      "pushedAt": "2026-12-27T17:32:18Z"
     },
     "mlm-games/mages": {
       "fullName": "mlm-games/Mages",
@@ -65,7 +65,7 @@
       "license": "AGPL-3.0",
       "archived": false,
       "htmlUrl": "https://github.com/mlm-games/Mages",
-      "pushedAt": "2026-12-25T11:53:59Z"
+      "pushedAt": "2026-12-28T04:49:25Z"
     }
   }
 }
